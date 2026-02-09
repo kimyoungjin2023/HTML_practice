@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Get: Query Parameter(?key=value) 데이터 전송 -->
+    <h1>Get 요청</h1>
+    <form action="https://google.com/search" method="get">
+        <input type="search" name="q" autocomplete="off">
+        <button>검색</button>
+    </form>
+    <!-- Post: 요청 본문(body) 데이터 전송 -->
+    <h1>Post 요청</h1>
+    <form action="https://httpbin.org/post" method="post">
+        <input type="password" name="name" autocomplete="off">
+        <button>전송</button>
+    </form>
+</body>
+</html>
